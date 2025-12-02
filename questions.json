@@ -1,0 +1,177 @@
+{
+  "heading": "G10_Literary Devices Part 2",
+  "topics": [
+    {
+      "heading": "Literary Devices Part 2",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Identify the literary device used in the following line:<br> “The lost hiker said the freezing mountain night was ‘a bit chilly.’”"],
+    "options": [
+      { "text": "Euphemism" },
+      { "text": "Hyperbole" },
+      { "text": "Dysphemism" },
+      { "text": "Understatement" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which of the following is a clear example of dysphemism?"],
+    "options": [
+      { "text": "He left the room to compose himself." },
+      { "text": "That car is an ancient tin can held together by hope." },
+      { "text": "She’s enjoying her golden years now." },
+      { "text": "His cooking is slightly less than perfect." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which option contains an example of hyperbole?"],
+    "options": [
+      { "text": "His apology was blunt enough to bruise feelings." },
+      { "text": "I’ve told you this story so many times it has its own passport." },
+      { "text": "She preferred calling mistakes ‘learning opportunities.’" },
+      { "text": "The storm last night was somewhat loud." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which sentence is using a euphemism?"],
+    "options": [
+      { "text": "He said the project was mildly demanding even though it took him three months." },
+      { "text": "They described the cramped apartment as ‘cosy’ during the inspection." },
+      { "text": "Her singing could shatter glass on a bad day." },
+      { "text": "This homework is so long it might outlive me." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Identify the literary device:<br> “My backpack weighs a thousand kilos when I carry all my books.”"],
+    "options": [
+      { "text": "Dysphemism" },
+      { "text": "Understatement" },
+      { "text": "Hyperbole" },
+      { "text": "Euphemism" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Pick the sentence that contains understatement."],
+    "options": [
+      { "text": "The exam destroyed me; my brain turned into mashed potatoes." },
+      { "text": "Climbing that mountain was a gentle stroll uphill." },
+      { "text": "She said he ‘rested permanently’ after the operation." },
+      { "text": "This pillow is harder than a brick wrapped in disappointment." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which of the following is NOT an example of dysphemism?"],
+    "options": [
+      { "text": "He lives in that rundown shack near the river." },
+      { "text": "The cafeteria served mystery sludge again today." },
+      { "text": "She works in that fancy-sounding ‘creativity lounge.’" },
+      { "text": "His handwriting looks like a tornado scribbled across the page." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": ["Which option uses a dysphemism instead of a euphemism?"],
+    "options": [
+      { "text": "They laid him off due to restructuring." },
+      { "text": "She called the outdated computer a prehistoric fossil." },
+      { "text": "He’s visually challenged, but manages well." },
+      { "text": "The teacher said the test might be somewhat tricky." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Identify the literary device:<br> “He isn’t the brightest bulb in the box, but he tries hard.”"],
+    "options": [
+      { "text": "Euphemism" },
+      { "text": "Dysphemism" },
+      { "text": "Understatement" },
+      { "text": "Hyperbole" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["Which of the following demonstrates hyperbole rather than dysphemism or understatement?"],
+    "options": [
+      { "text": "His room is a war zone of chaos and dust." },
+      { "text": "I waited in that queue for so long that entire generations were born." },
+      { "text": "He gently passed on after a long illness." },
+      { "text": "The scratch on my arm is a tiny inconvenience." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["Complete the sentence:<br> “When the ship lost control during the storm, it suddenly ran ______ near the rocky shore.”"],
+    "options": [
+      { "text": "Paint the town red" },
+      { "text": "Aground" },
+      { "text": "Paint yourself into a corner" },
+      { "text": "Flapdoodle" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["What is the meaning of the idiom “Paint yourself into a corner”?"],
+    "options": [
+      { "text": "To celebrate loudly and joyfully" },
+      { "text": "To believe or spread foolish nonsense" },
+      { "text": "To trap yourself in a difficult situation with limited choices" },
+      { "text": "To accidentally hit a wall during painting" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["Complete the sentence:<br> “Don’t believe everything he says—half of it is complete ______ and has no basis in reality.”"],
+    "options": [
+      { "text": "Muskmelon" },
+      { "text": "Paint the town red" },
+      { "text": "Flapdoodle" },
+      { "text": "Aground" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["What is the meaning of the word “Muskmelon”?"],
+    "options": [
+      { "text": "A type of nonsense or foolish talk" },
+      { "text": "A sweet fruit similar to cantaloupe" },
+      { "text": "To become stuck with no good options" },
+      { "text": "To celebrate wildly at night" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": ["Complete the sentence:<br> “After finishing their final exams, the students decided to go out and ______ to celebrate their freedom.”"],
+    "options": [
+      { "text": "Aground" },
+      { "text": "Flapdoodle" },
+      { "text": "Paint the town red" },
+      { "text": "Muskmelon" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
